@@ -6,7 +6,7 @@ export default function Footer() {
   return (
     <footer className="app-footer">
       <div className="app-footer__inner">
-        © {new Date().getFullYear()} • Legal Doc Reader • Footer màu đỏ
+        © {new Date().getFullYear()} •
       </div>
     </footer>
   );
