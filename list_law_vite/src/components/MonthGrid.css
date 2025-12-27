@@ -1,0 +1,90 @@
+/* src/components/MonthGrid.css */
+.month {
+  background: #ffffff;
+  border: 1px solid #e7e7e7;
+  border-radius: 10px;
+  overflow: visible;
+  display: flex;
+  flex-direction: column;
+  min-height: 420px;
+}
+
+.month__top {
+  padding: 12px;
+  border-bottom: 1px solid #efefef;
+}
+
+.month__title {
+  font-weight: 900;
+}
+
+.month__sub {
+  margin-top: 6px;
+  color: #5a5a5a;
+  font-size: 12px;
+}
+
+.month__grid {
+  padding: 12px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+/* Màu xanh biển cho viền */
+.month__btn {
+  border: 2px solid #1e63d6; /* xanh biển */
+  background: #ffffff;       /* nền trắng */
+  border-radius: 10px;
+  padding: 10px;
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+
+  min-width: 0;
+}
+
+/* Hover vẫn nền trắng, chỉ nhấn mạnh nhẹ */
+.month__btn:hover {
+  border-color: #134fb8;
+}
+
+.month__btn.isActive {
+  border-color: #134fb8;
+  box-shadow: 0 0 0 2px rgba(30, 99, 214, 0.15);
+}
+
+.month__num {
+  font-weight: 900;
+  font-size: 16px;
+  color: #000000; /* chữ đen */
+}
+
+/* Badge số lượng: giữ trung tính, nền trắng, viền xanh */
+.month__badge {
+  min-width: 26px;
+  height: 22px;
+  padding: 0 8px;
+  border-radius: 999px;
+
+  background: #ffffff;        /* nền trắng */
+  border: 2px solid #1e63d6;  /* viền xanh */
+  color: #000000;             /* chữ đen */
+
+  font-size: 12px;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+}
+
+/* Responsive: màn hình nhỏ 2 cột */
+@media (max-width: 1100px) {
+  .month__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

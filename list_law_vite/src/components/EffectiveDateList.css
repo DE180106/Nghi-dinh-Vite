@@ -1,0 +1,82 @@
+/* src/components/EffectiveDateList.css */
+.list {
+  background: #ffffff;
+  border: 1px solid #e7e7e7;
+  border-radius: 10px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  min-height: 420px;
+}
+
+.list__top {
+  padding: 12px;
+  border-bottom: 1px solid #efefef;
+}
+
+.list__title {
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.list__search {
+  width: 100%;
+  padding: 9px 10px;
+  border-radius: 8px;
+  border: 1px solid #d7d7d7;
+  outline: none;
+}
+
+.list__count {
+  margin-top: 8px;
+  color: #5a5a5a;
+  font-size: 12px;
+}
+
+.list__items {
+  padding: 8px;
+  overflow: auto;
+  max-height: 520px;
+}
+
+.list__item {
+  width: 100%;
+  text-align: left;
+  border: 1px solid #efefef;
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 10px;
+  cursor: pointer;
+  display: flex;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.list__item:hover {
+  border-color: #cfcfcf;
+}
+
+.list__item.isActive {
+  border-color: #1f1f1f;
+}
+
+.list__date {
+  min-width: 110px;
+  font-weight: 900;
+}
+
+.list__lawTitle {
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.list__hint {
+  color: #5a5a5a;
+  font-size: 12px;
+}
+
+.list__empty {
+  padding: 12px;
+  color: #5a5a5a;
+  font-size: 13px;
+}

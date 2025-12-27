@@ -1,0 +1,74 @@
+/* src/components/UploadCard.css */
+.upload-card {
+  background: #ffffff;
+  border: 1px solid #e7e7e7;
+  border-radius: 10px;
+  padding: 14px;
+}
+
+.upload-card__label {
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.upload-card__hint {
+  color: #5a5a5a;
+  font-size: 13px;
+}
+
+.upload-card__actions {
+  margin-top: 12px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.upload-card__fileBtn {
+  display: inline-flex;
+  align-items: center;
+  padding: 9px 12px;
+  border-radius: 8px;
+  border: 1px solid #cfcfcf;
+  background: #fafafa;
+  cursor: pointer;
+  font-weight: 600;
+  user-select: none;
+}
+
+.upload-card__parseBtn {
+  padding: 9px 12px;
+  border-radius: 8px;
+  border: 1px solid #1f1f1f;
+  background: #1f1f1f;
+  color: #ffffff;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.upload-card__parseBtn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.upload-card__fileName {
+  color: #3b3b3b;
+  font-size: 13px;
+  max-width: 520px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.upload-card__status {
+  margin-top: 10px;
+  color: #2f2f2f;
+  font-size: 13px;
+}
+
+.upload-card__error {
+  margin-top: 10px;
+  color: #b00020;
+  font-size: 13px;
+  font-weight: 600;
+}

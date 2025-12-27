@@ -1,0 +1,18 @@
+/* src/components/Header.css */
+.app-header {
+  padding: 18px 20px;
+  border-bottom: 1px solid #e7e7e7;
+  background: #ffffff;
+}
+
+.app-header__title {
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+
+.app-header__subtitle {
+  margin-top: 6px;
+  color: #5a5a5a;
+  font-size: 13px;
+}

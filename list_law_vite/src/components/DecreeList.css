@@ -1,0 +1,76 @@
+/* src/components/DecreeList.css */
+.decree {
+  background: #ffffff;
+  border: 1px solid #e7e7e7;
+  border-radius: 10px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  min-height: 420px;
+}
+
+.decree__top {
+  padding: 12px;
+  border-bottom: 1px solid #efefef;
+}
+
+.decree__title {
+  font-weight: 900;
+}
+
+.decree__sub {
+  margin-top: 6px;
+  color: #5a5a5a;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.decree__search {
+  width: 100%;
+  margin-top: 10px;
+  padding: 9px 10px;
+  border-radius: 8px;
+  border: 1px solid #d7d7d7;
+  outline: none;
+}
+
+.decree__items {
+  padding: 8px;
+  overflow: auto;
+  max-height: 520px;
+}
+
+.decree__item {
+  width: 100%;
+  text-align: left;
+  border: 1px solid #efefef;
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 10px;
+  cursor: pointer;
+  margin-bottom: 8px;
+}
+
+.decree__item:hover {
+  border-color: #cfcfcf;
+}
+
+.decree__item.isActive {
+  border-color: #1f1f1f;
+}
+
+.decree__itemTitle {
+  font-weight: 800;
+  margin-bottom: 6px;
+}
+
+.decree__itemMeta {
+  color: #5a5a5a;
+  font-size: 12px;
+}
+
+.decree__empty {
+  padding: 12px;
+  color: #5a5a5a;
+  font-size: 13px;
+}

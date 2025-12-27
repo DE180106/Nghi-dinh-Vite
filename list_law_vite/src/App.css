@@ -1,0 +1,53 @@
+/* src/App.css */
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #f6f6f6;
+}
+
+.app-main {
+  flex: 1;
+}
+
+.app-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* TOP: 2 cột (tháng | danh sách nghị định) */
+.app-gridTop {
+  display: grid;
+  grid-template-columns: 340px 1fr;
+  gap: 14px;
+}
+
+@media (max-width: 1100px) {
+  .app-gridTop {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Placeholder khi chưa chọn tháng */
+.panel-placeholder {
+  background: #ffffff;
+  border: 1px solid #e7e7e7;
+  border-radius: 10px;
+  padding: 12px;
+  min-height: 420px;
+  color: #5a5a5a;
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+/* Viewer nằm bên dưới cùng (full width) */
+.app-viewerBottom {
+  margin-top: 8px;
+}

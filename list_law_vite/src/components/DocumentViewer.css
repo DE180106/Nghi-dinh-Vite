@@ -1,0 +1,81 @@
+/* src/components/DocumentViewer.css */
+.viewer {
+  background: #ffffff;
+  border: 1px solid #e7e7e7;
+  border-radius: 10px;
+  padding: 12px;
+  min-height: 420px;
+  display: flex;
+  flex-direction: column;
+}
+
+.viewer--empty .viewer__placeholder {
+  color: #5a5a5a;
+  margin-top: 10px;
+  font-size: 13px;
+}
+
+.viewer__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+  flex-wrap: wrap;
+  border-bottom: 1px solid #efefef;
+  padding-bottom: 10px;
+}
+
+.viewer__title {
+  font-weight: 900;
+}
+
+.viewer__pill {
+  border: 1px solid #e7e7e7;
+  border-radius: 999px;
+  padding: 6px 10px;
+  background: #fafafa;
+  font-size: 13px;
+}
+
+.viewer__meta {
+  margin: 10px 0;
+}
+
+.viewer__lawTitle {
+  font-weight: 800;
+}
+
+.viewer__html {
+  margin-top: 6px;
+  overflow: auto;
+  flex: 1;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #efefef;
+  background: #fcfcfc;
+}
+
+/* Định dạng table rõ ràng */
+.viewer__html table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.viewer__html td,
+.viewer__html th {
+  border: 1px solid #c9c9c9;
+  padding: 8px;
+  vertical-align: top;
+}
+
+/* Highlight khi chọn nghị định */
+.viewer__html .doc-anchor-highlight {
+  outline: 3px solid #134fb8;
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+.viewer__html .doc-row-highlight td,
+.viewer__html .doc-row-highlight th {
+  background: #fff7d6;
+}
